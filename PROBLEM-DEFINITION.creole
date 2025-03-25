@@ -1,0 +1,50 @@
+**NEED STATEMENT : THEARD FORGE**
+
+| Questions | Answers | Objective | Function | Constraint |
+| What should be the dimensions of the machine? | 50cm x 30cm x 40cm | - | - | yes
+| What thickness of yarn would you use? | Medium (3-5mm), thin threads | yes | - | -
+| How will the machine be powered? | Electrically powered | - | - | yes
+| What materials will be used for the frame? | light weight material | yes | - | -
+| does the device include any actuator | yes | yes | - | -
+| does the device include yarn tension sensor | yes | - | yes | -
+| does the machine adjusts the yarn tension | yes | - | - | yes
+| What is the expected speed of knitting? | nearly 20 stitches per minute | - | - | yes
+| does the device include emergency button | yes | - | yes | -
+| is the device compatible to accommodate different size threads for knitting? | yes | yes | - | -
+| Is the machine easy to operate? | yes | yes | - | -
+| what is the expected lifespan of the machine? | nearly 5 years | - | - | yes
+| does the machine include any thread break indicator? | Yes | - | yes | -
+| Are the components used in the machine eco friendly? | No | yes | - | -
+| Can the machine notify users when the thread spool is about to finish? | No | - | yes | -
+| Can the machine detect and fix broken thread automatically? | No | - | yes | -
+| Does it include auto stop functionality? | Yes | - | yes | -
+| Is the device portable ? | Yes | yes | - | -
+| How will the machine be operated? | Electrically powered | - | yes | -
+
+
+
+IDENTIFYING CLIENT'S OBJECTIVES
+
+PROBLEM DEFINITION VERSION 1.1
+
+The objective of this project is to develop an automated knitting machine, named Thread Forge, which enhances the efficiency and precision of the knitting process. The machine should be able to handle thin to medium-thickness yarn, It is made with light weight material for its frame and is powered externally. It should also be easy to operate with minimal maintenance, ensuring a practical and user-friendly experience for textile production.
+
+
+IDENTIFY CONSTRAINTS
+
+PROBLEM DEFINITION VERSION 1.2
+
+The objective of this project is to develop an automated knitting machine, named Thread Forge, which enhances the efficiency and precision of the knitting process. The machine should be able to handle thin to medium-thickness yarn, It is made with light weight material for its frame and is powered externally. It should also be easy to operate with minimal maintenance, ensuring a practical and user-friendly experience for textile production.
+
+The machine should have the ability to monitor yarn tension using a yarn tension, ensuring that the knitting process remains consistent and accurate. It must automatically adjust the yarn tension through a motorized tensioner, reducing the chances of errors due to uneven tension. To enhance safety and reliability, the machine should incorporate an error detection mechanism and include an emergency stop button to prevent further issues when an error is identified.
+
+
+ESTABLISH FUNCTIONS
+
+PROBLEM DEFINITION VERSION 1.3
+
+The objective of this project is to develop an automated knitting machine, named Thread Forge, which enhances the efficiency and precision of the knitting process. The machine should be able to handle thin to medium-thickness yarn, It is made with light weight material for its frame and is powered externally. It should also be easy to operate with minimal maintenance, ensuring a practical and user-friendly experience for textile production.
+
+The machine should have the ability to monitor yarn tension using a yarn tension, ensuring that the knitting process remains consistent and accurate. It must automatically adjust the yarn tension through a motorized tensioner, reducing the chances of errors due to uneven tension. To enhance safety and reliability, the machine should incorporate an error detection mechanism and include an emergency stop button to prevent further issues when an error is identified.
+
+The machine's design must meet the following key constraints: Compact dimensions (50cm x 30cm x 40cm), electrical operation (not battery-powered), and portability. It should maintain a knitting speed of 20 stitches per minute while prioritizing eco-friendly materials. However, it will not include automatic broken thread fixing or a thread spool end notifier, requiring user supervision for these aspects.
