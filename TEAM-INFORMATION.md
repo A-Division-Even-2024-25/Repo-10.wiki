@@ -1,4 +1,3 @@
-/table
 Sl. No. | Name | Roll No. | USN | Email ID
 -- | -- | -- | -- | --
 1 | Srujana Gadag | 114 | 01FE24BCS127 | 01fe24bcs127@kletech.an.in
